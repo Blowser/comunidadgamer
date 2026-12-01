@@ -99,6 +99,13 @@
 				<groupId>org.owasp</groupId>
 				<artifactId>dependency-check-maven</artifactId>
 				<version>12.1.8</version>
+
+				<!-- API KEY DE NVD -->
+				<configuration>
+					<nvdApiKey>70739F74-5E43-4978-88B2-73B9462FBD6B</nvdApiKey>
+				</configuration>
+
+				
 				<executions>
 					<execution>
 						<goals>
