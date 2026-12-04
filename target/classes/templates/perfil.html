@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil Gamer</title>
+    <link rel="stylesheet"
+          type="text/css"
+          href="/estilo.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Perfil de Usuario</h1>
+</header>
+
+<main>
+
+    <h2>Configuración del Perfil Gamer</h2>
+
+    <form th:action="@{/perfil}" method="post">
+
+        <input type="hidden"
+               th:name="${_csrf.parameterName}"
+               th:value="${_csrf.token}" />
+
+        <div>
+            <label for="nickname">
+                Nickname
+            </label>
+            <br>
+
+            <input type="text"
+                   id="nickname"
+                   name="nickname"
+                   th:value="${perfil.nickname}"
+                   required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="avatar">
+                Avatar
+            </label>
+            <br>
+
+            <select id="avatar" name="avatar">
+
+                <option value="Entrenador Pokémon"
+                        th:selected="${perfil.avatar == 'Entrenador Pokémon'}">
+                    Entrenador Pokémon
+                </option>
+
+                <option value="Mago Arcano"
+                        th:selected="${perfil.avatar == 'Mago Arcano'}">
+                    Mago Arcano
+                </option>
+
+                <option value="Guerrero Legendario"
+                        th:selected="${perfil.avatar == 'Guerrero Legendario'}">
+                    Guerrero Legendario
+                </option>
+
+                <option value="Piloto Espacial"
+                        th:selected="${perfil.avatar == 'Piloto Espacial'}">
+                    Piloto Espacial
+                </option>
+
+                <option value="Samurái Gamer"
+                        th:selected="${perfil.avatar == 'Samurái Gamer'}">
+                    Samurái Gamer
+                </option>
+
+            </select>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="juegoFavorito">
+                Juego Favorito
+            </label>
+            <br>
+
+            <select id="juegoFavorito" name="juegoFavorito">
+
+                <option value="Pokémon TCG"
+                        th:selected="${perfil.juegoFavorito == 'Pokémon TCG'}">
+                    Pokémon TCG
+                </option>
+
+                <option value="League of Legends"
+                        th:selected="${perfil.juegoFavorito == 'League of Legends'}">
+                    League of Legends
+                </option>
+
+                <option value="Valorant"
+                        th:selected="${perfil.juegoFavorito == 'Valorant'}">
+                    Valorant
+                </option>
+
+                <option value="Minecraft"
+                        th:selected="${perfil.juegoFavorito == 'Minecraft'}">
+                    Minecraft
+                </option>
+
+                <option value="Fortnite"
+                        th:selected="${perfil.juegoFavorito == 'Fortnite'}">
+                    Fortnite
+                </option>
+
+            </select>
+        </div>
+
+        <br>
+
+        <button type="submit">
+            Guardar Perfil
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="/home">
+        Volver al Inicio
+    </a>
+
+</main>
+
+</body>
+</html>
