@@ -2,7 +2,7 @@ package cl.duoc.comunidadgamer.entity;
 
 public class Perfil {
 
-    private String username;
+    private String nickname;
     private String avatar;
     private String juegoFavorito;
 
@@ -10,23 +10,23 @@ public class Perfil {
     }
 
     public Perfil(
-        String username,
+        String nickname,
         String avatar,
         String juegoFavorito) {
 
-        this.username = username;
+        this.nickname = nickname;
         this.avatar = avatar;
         this.juegoFavorito = juegoFavorito;
     }
 
     
     // getters y setters
-    public String getUsername() {
-        return username;
+    public String getnickname() {
+        return nickname;
     }
 
-    public void setUsername(String username) {
-        this.username = username;
+    public void setnickname(String nickname) {
+        this.nickname = nickname;
     }
 
     public String getAvatar() {
