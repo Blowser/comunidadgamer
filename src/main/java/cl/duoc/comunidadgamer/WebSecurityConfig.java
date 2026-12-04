@@ -22,7 +22,7 @@ import org.springframework.security.web.authentication.UsernamePasswordAuthentic
 import cl.duoc.comunidadgamer.security.Constantes;
 import cl.duoc.comunidadgamer.security.JwtAuthorizationFilter;
 import cl.duoc.comunidadgamer.security.LoginSuccessHandler;
-
+import org.springframework.security.config.Customizer;
 @Configuration
 @EnableWebSecurity
 public class WebSecurityConfig {
@@ -49,7 +49,7 @@ public class WebSecurityConfig {
 
         http
 
-                .csrf(csrf -> csrf.disable())
+                .csrf(Customizer.withDefaults())
 
                 .authorizeHttpRequests(authz -> authz
 
