@@ -41,9 +41,4 @@ public class HomeController {
         return "login";
     }
 
-    @GetMapping("/perfil")
-    public String perfil() {
-        return "perfil";
-    }
-
 }
