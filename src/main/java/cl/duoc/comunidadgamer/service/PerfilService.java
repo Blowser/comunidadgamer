@@ -15,23 +15,23 @@ public class PerfilService {
     public PerfilService() {
 
         perfiles.put(
-                "user",
-                new Perfil(
-                        "user",
-                        "Entrenador Pokémon",
-                        "Pokémon TCG"));
+        "user",
+        new Perfil(
+                "PikachuMaster",
+                "Entrenador Pokémon",
+                "Pokémon TCG"));
 
         perfiles.put(
                 "admin",
                 new Perfil(
-                        "admin",
+                        "MegaManectric",
                         "Samurái Gamer",
                         "League of Legends"));
 
         perfiles.put(
                 "doctor",
                 new Perfil(
-                        "doctor",
+                        "DrGengar",
                         "Mago Arcano",
                         "Valorant"));
     }
