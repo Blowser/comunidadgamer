@@ -26,15 +26,15 @@
                th:value="${_csrf.token}" />
 
         <div>
-            <label for="username">
-                Nombre de Usuario
+            <label for="nickname">
+                Nickname
             </label>
             <br>
 
             <input type="text"
-                   id="username"
-                   name="username"
-                   th:value="${perfil.username}"
+                   id="nickname"
+                   name="nickname"
+                   th:value="${perfil.nickname}"
                    required>
         </div>
 
@@ -46,8 +46,7 @@
             </label>
             <br>
 
-            <select id="avatar"
-                    name="avatar">
+            <select id="avatar" name="avatar">
 
                 <option value="Entrenador Pokémon"
                         th:selected="${perfil.avatar == 'Entrenador Pokémon'}">
@@ -85,8 +84,7 @@
             </label>
             <br>
 
-            <select id="juegoFavorito"
-                    name="juegoFavorito">
+            <select id="juegoFavorito" name="juegoFavorito">
 
                 <option value="Pokémon TCG"
                         th:selected="${perfil.juegoFavorito == 'Pokémon TCG'}">
