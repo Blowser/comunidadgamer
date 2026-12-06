@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>AuthController.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report"></a> &gt; <a href="index.source.html" class="el_package">cl.duoc.comunidadgamer.controller</a> &gt; <span class="el_source">AuthController.java</span></div><h1>AuthController.java</h1><pre class="source lang-java linenums">package cl.duoc.comunidadgamer.controller;
+
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.security.core.userdetails.UserDetailsService;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.web.bind.annotation.*;
+
+import cl.duoc.comunidadgamer.entity.LoginRequest;
+import cl.duoc.comunidadgamer.entity.LoginResponse;
+import cl.duoc.comunidadgamer.service.JwtService;
+
+@RestController
+@RequestMapping(&quot;/api/auth&quot;)
+public class AuthController {
+
+    private final JwtService jwtService;
+    private final UserDetailsService userDetailsService;
+    private final PasswordEncoder passwordEncoder;
+
+<span class="fc" id="L20">    public AuthController(</span>
+            JwtService jwtService,
+            UserDetailsService userDetailsService,
+            PasswordEncoder passwordEncoder) {
+
+<span class="fc" id="L25">        this.jwtService = jwtService;</span>
+<span class="fc" id="L26">        this.userDetailsService = userDetailsService;</span>
+<span class="fc" id="L27">        this.passwordEncoder = passwordEncoder;</span>
+<span class="fc" id="L28">    }</span>
+
+    @PostMapping(&quot;/login&quot;)
+    public LoginResponse login(
+            @RequestBody LoginRequest request) {
+
+<span class="nc" id="L34">        UserDetails userDetails =</span>
+<span class="nc" id="L35">                userDetailsService.loadUserByUsername(</span>
+<span class="nc" id="L36">                        request.getUsername());</span>
+
+<span class="nc" id="L38">        if (!passwordEncoder.matches(</span>
+<span class="nc" id="L39">                request.getPassword(),</span>
+<span class="nc bnc" id="L40" title="All 2 branches missed.">                userDetails.getPassword())) {</span>
+
+<span class="nc" id="L42">            throw new RuntimeException(</span>
+<span class="nc" id="L43">                    &quot;Credenciales inválidas&quot;);</span>
+        }
+
+<span class="nc" id="L46">        String token =</span>
+<span class="nc" id="L47">        jwtService.generateToken(</span>
+
+<span class="nc" id="L49">                userDetails.getUsername(),</span>
+
+<span class="nc" id="L51">                userDetails.getAuthorities()</span>
+<span class="nc" id="L52">                        .stream()</span>
+<span class="nc" id="L53">                        .map(authority -&gt;</span>
+<span class="nc" id="L54">                                authority.getAuthority())</span>
+<span class="nc" id="L55">                        .toList());</span>
+
+<span class="nc" id="L57">        return new LoginResponse(token);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>

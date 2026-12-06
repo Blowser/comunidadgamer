@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>EventoController.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report"></a> &gt; <a href="index.source.html" class="el_package">cl.duoc.comunidadgamer.controller</a> &gt; <span class="el_source">EventoController.java</span></div><h1>EventoController.java</h1><pre class="source lang-java linenums">package cl.duoc.comunidadgamer.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import cl.duoc.comunidadgamer.entity.Evento;
+import cl.duoc.comunidadgamer.service.EventoService;
+
+@Controller
+public class EventoController {
+
+    private final EventoService eventoService;
+
+<span class="fc" id="L18">    public EventoController(EventoService eventoService) {</span>
+<span class="fc" id="L19">        this.eventoService = eventoService;</span>
+<span class="fc" id="L20">    }</span>
+
+    @GetMapping(&quot;/eventos&quot;)
+    public String eventos(Model model) {
+
+<span class="fc" id="L25">        model.addAttribute(</span>
+<span class="fc" id="L26">                &quot;eventos&quot;,</span>
+<span class="fc" id="L27">                eventoService.getAllEventos());</span>
+
+<span class="fc" id="L29">        return &quot;eventos&quot;;</span>
+    }
+
+    @GetMapping(&quot;/evento-detalle/{id}&quot;)
+    public String eventoDetalle(
+            @PathVariable Long id,
+            Model model) {
+
+<span class="nc" id="L37">        Evento evento = eventoService.getEventoById(id);</span>
+
+<span class="nc" id="L39">        model.addAttribute(&quot;evento&quot;, evento);</span>
+
+<span class="nc" id="L41">        return &quot;evento-detalle&quot;;</span>
+    }
+    
+    @GetMapping(&quot;/proximos-eventos&quot;)
+    public String proximosEventos(
+            Model model) {
+
+<span class="nc" id="L48">        model.addAttribute(</span>
+<span class="nc" id="L49">                &quot;eventos&quot;,</span>
+<span class="nc" id="L50">                eventoService.getAllEventos());</span>
+
+<span class="nc" id="L52">        return &quot;proximos-eventos&quot;;</span>
+    }
+
+    @GetMapping(&quot;/crear-evento&quot;)
+    public String crearEvento() {
+<span class="fc" id="L57">        return &quot;crear-evento&quot;;</span>
+    }
+
+    @PostMapping(&quot;/crear-evento&quot;)
+    public String guardarEvento(
+            @ModelAttribute Evento evento) {
+
+<span class="fc" id="L64">        eventoService.agregarEvento(evento);</span>
+
+<span class="fc" id="L66">        return &quot;redirect:/eventos&quot;;</span>
+    }
+
+    @GetMapping(&quot;/eliminar-evento/{id}&quot;)
+    public String eliminarEvento(
+            @PathVariable Long id) {
+
+<span class="nc" id="L73">        eventoService.eliminarEvento(id);</span>
+
+<span class="nc" id="L75">        return &quot;redirect:/eventos&quot;;</span>
+    }
+
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>
