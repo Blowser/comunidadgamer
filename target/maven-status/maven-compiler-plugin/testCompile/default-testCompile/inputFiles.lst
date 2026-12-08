@@ -1,5 +1,15 @@
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\ComunidadgamerApplicationTests.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\controller\AuthControllerTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\controller\EventoControllerTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\controller\HomeControllerTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\controller\PerfilControllerTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\controller\SecuredControllerTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\entity\EventoTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\entity\LoginRequestTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\entity\LoginResponseTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\entity\PerfilTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\security\LoginSuccessHandlerTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\service\EventoServiceTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\service\JwtServiceTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\service\PerfilServiceTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\WebSecurityConfigTest.java

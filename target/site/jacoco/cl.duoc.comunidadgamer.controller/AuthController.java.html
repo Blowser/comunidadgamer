@@ -31,30 +31,30 @@ public class AuthController {
     public LoginResponse login(
             @RequestBody LoginRequest request) {
 
-<span class="nc" id="L34">        UserDetails userDetails =</span>
-<span class="nc" id="L35">                userDetailsService.loadUserByUsername(</span>
-<span class="nc" id="L36">                        request.getUsername());</span>
+<span class="fc" id="L34">        UserDetails userDetails =</span>
+<span class="fc" id="L35">                userDetailsService.loadUserByUsername(</span>
+<span class="fc" id="L36">                        request.getUsername());</span>
 
-<span class="nc" id="L38">        if (!passwordEncoder.matches(</span>
-<span class="nc" id="L39">                request.getPassword(),</span>
-<span class="nc bnc" id="L40" title="All 2 branches missed.">                userDetails.getPassword())) {</span>
+<span class="fc" id="L38">        if (!passwordEncoder.matches(</span>
+<span class="fc" id="L39">                request.getPassword(),</span>
+<span class="fc bfc" id="L40" title="All 2 branches covered.">                userDetails.getPassword())) {</span>
 
-<span class="nc" id="L42">            throw new RuntimeException(</span>
-<span class="nc" id="L43">                    &quot;Credenciales inválidas&quot;);</span>
+<span class="fc" id="L42">            throw new RuntimeException(</span>
+<span class="fc" id="L43">                    &quot;Credenciales inválidas&quot;);</span>
         }
 
-<span class="nc" id="L46">        String token =</span>
-<span class="nc" id="L47">        jwtService.generateToken(</span>
+<span class="fc" id="L46">        String token =</span>
+<span class="fc" id="L47">        jwtService.generateToken(</span>
 
-<span class="nc" id="L49">                userDetails.getUsername(),</span>
+<span class="fc" id="L49">                userDetails.getUsername(),</span>
 
-<span class="nc" id="L51">                userDetails.getAuthorities()</span>
-<span class="nc" id="L52">                        .stream()</span>
-<span class="nc" id="L53">                        .map(authority -&gt;</span>
-<span class="nc" id="L54">                                authority.getAuthority())</span>
-<span class="nc" id="L55">                        .toList());</span>
+<span class="fc" id="L51">                userDetails.getAuthorities()</span>
+<span class="fc" id="L52">                        .stream()</span>
+<span class="fc" id="L53">                        .map(authority -&gt;</span>
+<span class="fc" id="L54">                                authority.getAuthority())</span>
+<span class="fc" id="L55">                        .toList());</span>
 
-<span class="nc" id="L57">        return new LoginResponse(token);</span>
+<span class="fc" id="L57">        return new LoginResponse(token);</span>
     }
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>
