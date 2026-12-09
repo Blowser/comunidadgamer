@@ -8,6 +8,7 @@ C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgam
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\entity\LoginRequestTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\entity\LoginResponseTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\entity\PerfilTest.java
+C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\security\JwtAuthorizationFilterTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\security\LoginSuccessHandlerTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\service\EventoServiceTest.java
 C:\Users\corte\OneDrive\Escritorio\seguridadycalidad-comunidadgamer\comunidadgamer\src\test\java\cl\duoc\comunidadgamer\service\JwtServiceTest.java

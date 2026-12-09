@@ -2,7 +2,7 @@ GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_
 ,cl.duoc.comunidadgamer.service,PerfilService,0,59,0,0,0,25,0,4,0,4
 ,cl.duoc.comunidadgamer.service,EventoService,1,109,5,7,0,33,5,8,0,7
 ,cl.duoc.comunidadgamer.service,JwtService,0,63,0,0,0,31,0,6,0,6
-,cl.duoc.comunidadgamer.security,JwtAuthorizationFilter,89,3,8,0,48,1,9,1,5,1
+,cl.duoc.comunidadgamer.security,JwtAuthorizationFilter,41,51,3,5,20,29,3,7,1,5
 ,cl.duoc.comunidadgamer.security,LoginSuccessHandler,0,40,0,0,0,22,0,3,0,3
 ,cl.duoc.comunidadgamer.controller,SecuredController,0,6,0,0,0,2,0,2,0,2
 ,cl.duoc.comunidadgamer.controller,PerfilController,0,31,0,0,0,18,0,3,0,3
