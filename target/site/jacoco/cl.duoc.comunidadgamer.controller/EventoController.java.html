@@ -34,22 +34,22 @@ public class EventoController {
             @PathVariable Long id,
             Model model) {
 
-<span class="nc" id="L37">        Evento evento = eventoService.getEventoById(id);</span>
+<span class="fc" id="L37">        Evento evento = eventoService.getEventoById(id);</span>
 
-<span class="nc" id="L39">        model.addAttribute(&quot;evento&quot;, evento);</span>
+<span class="fc" id="L39">        model.addAttribute(&quot;evento&quot;, evento);</span>
 
-<span class="nc" id="L41">        return &quot;evento-detalle&quot;;</span>
+<span class="fc" id="L41">        return &quot;evento-detalle&quot;;</span>
     }
     
     @GetMapping(&quot;/proximos-eventos&quot;)
     public String proximosEventos(
             Model model) {
 
-<span class="nc" id="L48">        model.addAttribute(</span>
-<span class="nc" id="L49">                &quot;eventos&quot;,</span>
-<span class="nc" id="L50">                eventoService.getAllEventos());</span>
+<span class="fc" id="L48">        model.addAttribute(</span>
+<span class="fc" id="L49">                &quot;eventos&quot;,</span>
+<span class="fc" id="L50">                eventoService.getAllEventos());</span>
 
-<span class="nc" id="L52">        return &quot;proximos-eventos&quot;;</span>
+<span class="fc" id="L52">        return &quot;proximos-eventos&quot;;</span>
     }
 
     @GetMapping(&quot;/crear-evento&quot;)
@@ -70,9 +70,9 @@ public class EventoController {
     public String eliminarEvento(
             @PathVariable Long id) {
 
-<span class="nc" id="L73">        eventoService.eliminarEvento(id);</span>
+<span class="fc" id="L73">        eventoService.eliminarEvento(id);</span>
 
-<span class="nc" id="L75">        return &quot;redirect:/eventos&quot;;</span>
+<span class="fc" id="L75">        return &quot;redirect:/eventos&quot;;</span>
     }
 
 }
